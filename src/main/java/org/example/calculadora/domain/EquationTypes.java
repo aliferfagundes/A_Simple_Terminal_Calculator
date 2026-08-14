@@ -14,12 +14,6 @@ public enum EquationTypes
             double result = num1 * num2;
             return result;
         }
-
-        @Override
-        protected Integer EquationResultMult(Integer num1, Integer num2) {
-            Integer result = num1 * num2;
-            return result;
-        }
     },
 
 
@@ -28,11 +22,6 @@ public enum EquationTypes
         @Override
         protected double EquationResult(double num1, double num2) {
             double result = num1 + num2;
-            return result;
-        }
-        @Override
-        protected Integer EquationResultMult(Integer num1, Integer num2) {
-            Integer result = num1 + num2;
             return result;
         }
 
@@ -58,11 +47,6 @@ public enum EquationTypes
 
         }
 
-        @Override
-        protected Integer EquationResultMult(Integer num1, Integer num2) {
-            Integer result = num1 - num2;
-            return result;
-        }
     },
 
 
@@ -75,12 +59,6 @@ public enum EquationTypes
         }
 
         @Override
-        protected Integer EquationResultMult(Integer num1, Integer num2) {
-            Integer result = num1 / num2;
-            return result;
-        }
-
-        @Override
         protected double EquationResultMult(double num1, double num2) {
             double result = num1 / num2;
             return result;
@@ -88,7 +66,6 @@ public enum EquationTypes
     };
     public final String TIPO;
     protected abstract double EquationResult(double num1, double num2);
-    protected abstract Integer EquationResultMult(Integer num1, Integer num2);
     protected abstract double EquationResultMult(double num1, double num2);
     EquationTypes(String valor){
         this.TIPO = valor;
